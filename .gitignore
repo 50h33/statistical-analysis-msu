@@ -1,3 +1,4 @@
 *.pdf
 .omx/*
 .temp/*
+.omc/
